@@ -1,8 +1,11 @@
-- 👋 Hi, I’m Lex.
-- 👀 I’m interested in Programming bots for Discord.
-- 🌱 I’m currently learning Microsystems and local networks in a small town in Barcelona, Spain.
-- 💞️ I’m looking to collaborate on none, depending on what I need
-- 📫 How to contact me by Twitter (@L3x_25), Instagram (@19Lex_) or Discord (L3x_25#3052)
-- 🇪🇸 I understand Spanish, Catalan, English and a bit Italian. 
-- 🎂 My birthday is 31st of December. I am 18 years old now.
-- 🤔 My real name is Alex, but my friends call me Lex and Alexa.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/circuit-lap-racer-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="assets/circuit-lap-racer-light.gif">
+    <img src="assets/circuit-lap-racer-dark.gif" alt="Circuit Lap Racer, animated ASCII art" width="900">
+  </picture>
+</p>
+
+<h1 align="center"></h1>
+
+<p align="center"></p>
